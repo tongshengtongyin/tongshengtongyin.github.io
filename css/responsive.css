@@ -1,0 +1,392 @@
+/* ============================================
+   童声同音公益网站 - 响应式样式
+   ============================================ */
+
+/* ---- 移动端导航菜单 ---- */
+@media (max-width: 768px) {
+  .mobile-menu-btn {
+    display: block;
+  }
+
+  .navigation {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 75%;
+    max-width: 300px;
+    height: 100vh;
+    background: var(--color-white);
+    box-shadow: var(--shadow-xl);
+    transition: right var(--transition-normal);
+    z-index: 1000;
+    padding-top: calc(var(--header-height) + var(--spacing-xl));
+  }
+
+  .navigation.active {
+    right: 0;
+  }
+
+  .nav-list {
+    flex-direction: column;
+    gap: 0;
+    padding: 0 var(--spacing-xl);
+  }
+
+  .nav-link {
+    display: block;
+    padding: var(--spacing-md) 0;
+    border-bottom: 1px solid var(--color-border);
+    font-size: var(--font-size-base);
+  }
+
+  .nav-link::after {
+    display: none;
+  }
+
+  /* 移动端遮罩 */
+  .nav-overlay {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 999;
+  }
+
+  .nav-overlay.active {
+    display: block;
+  }
+}
+
+/* ---- 移动端布局调整 (max-width: 768px) ---- */
+@media (max-width: 768px) {
+  :root {
+    --font-size-4xl: 2.25rem;
+    --font-size-3xl: 1.75rem;
+    --font-size-2xl: 1.375rem;
+    --container-padding: 1rem;
+  }
+
+  .section {
+    padding: var(--spacing-2xl) 0;
+  }
+
+  .hero {
+    min-height: 60vh;
+    padding-top: calc(var(--header-height) + var(--spacing-2xl));
+  }
+
+  .hero-content h1 {
+    font-size: var(--font-size-3xl);
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-md);
+  }
+
+  .stat-number {
+    font-size: var(--font-size-2xl);
+  }
+
+  .footer-content {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+  }
+
+  .steps {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .step-arrow {
+    display: none;
+  }
+
+  .comparison-table {
+    font-size: var(--font-size-sm);
+  }
+
+  .comparison-table th,
+  .comparison-table td {
+    padding: var(--spacing-sm) var(--spacing-md);
+  }
+
+  .btn {
+    padding: 10px 24px;
+    font-size: var(--font-size-sm);
+  }
+
+  .btn-download {
+    padding: 12px 28px;
+    font-size: var(--font-size-base);
+  }
+
+  /* 移动端网格：所有多列网格降为单列或双列 */
+  .values-grid,
+  .features-grid,
+  .preview-grid,
+  .content-grid,
+  .participation-grid,
+  .partner-grid,
+  .partner-grid-join,
+  .grid-2col,
+  .grid-3col,
+  .grid-4col,
+  .volunteer-grid,
+  .advisor-grid,
+  .honor-grid,
+  .params-grid,
+  .team-grid-row {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* 移动端弹窗优化 */
+  .intro-modal-content {
+    padding: var(--spacing-xl);
+    margin: var(--spacing-md);
+    max-width: 90%;
+  }
+
+  .intro-modal-avatar {
+    width: 80px;
+    height: 80px;
+  }
+
+  .intro-modal-name {
+    font-size: var(--font-size-xl);
+  }
+
+  /* 移动端Hero文字优化 */
+  .hero-title-gradient,
+  .hero-title-team,
+  .hero-title-pen,
+  .hero-title-nfc,
+  .hero-title-app {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1.2rem;
+  }
+
+  .hero-desc-home,
+  .hero-desc-team,
+  .hero-desc-pen,
+  .hero-desc-nfc,
+  .app-desc {
+    font-size: 1rem;
+  }
+
+  /* 移动端合作伙伴卡片优化 */
+  .partner-card {
+    min-height: 220px;
+  }
+
+  .partner-title {
+    font-size: 1rem;
+    bottom: 5rem;
+  }
+
+  .partner-desc {
+    font-size: 0.85rem;
+    bottom: 1rem;
+  }
+
+  /* 移动端卡片优化 */
+  .team-card,
+  .advisor-card,
+  .icon-card,
+  .card,
+  .honor-card,
+  .volunteer-card {
+    padding: var(--spacing-lg);
+  }
+
+  .team-avatar {
+    width: 100px;
+    height: 100px;
+  }
+
+  .advisor-avatar {
+    width: 50px;
+    height: 50px;
+  }
+
+  /* 移动端按钮组优化 */
+  .btn-group-center {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .btn-group-center .btn {
+    width: 100%;
+    max-width: 300px;
+  }
+
+  /* 移动端CTA按钮优化 */
+  .cta-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* 移动端预览手机优化 */
+  .preview-phone {
+    max-width: 280px;
+    margin: 0 auto;
+  }
+}
+
+/* ---- Small devices (576px+) ---- */
+@media (min-width: 576px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---- Medium devices / Tablets (768px+) ---- */
+@media (min-width: 768px) {
+  .footer-content {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  /* 平板：恢复部分网格布局 */
+  .values-grid,
+  .features-grid,
+  .preview-grid,
+  .content-grid,
+  .participation-grid,
+  .partner-grid,
+  .partner-grid-join {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-2col,
+  .volunteer-grid,
+  .advisor-grid,
+  .honor-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-3col {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .grid-4col,
+  .params-grid,
+  .team-grid-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  /* 平板端按钮组恢复横向 */
+  .btn-group-center {
+    flex-direction: row;
+  }
+
+  .btn-group-center .btn {
+    width: auto;
+  }
+}
+
+/* ---- Large devices / Desktops (992px+) ---- */
+@media (min-width: 992px) {
+  .stats {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  /* 桌面：恢复完整网格布局 */
+  .values-grid,
+  .features-grid,
+  .preview-grid,
+  .content-grid,
+  .participation-grid,
+  .partner-grid,
+  .partner-grid-join,
+  .grid-3col {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .grid-4col,
+  .params-grid,
+  .team-grid-row {
+    grid-template-columns: repeat(4, 1fr);
+  }
+
+  .contact-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* ---- Extra large devices (1200px+) ---- */
+@media (min-width: 1200px) {
+  :root {
+    --container-padding: 2rem;
+  }
+}
+
+/* ---- 触摸设备优化 ---- */
+@media (hover: none) and (pointer: coarse) {
+  .btn,
+  .nav-link,
+  .card-link {
+    min-height: 44px;
+    min-width: 44px;
+  }
+
+  .card:hover {
+    transform: none;
+  }
+
+  .icon-card:hover {
+    transform: none;
+  }
+
+  .team-card:hover {
+    transform: none;
+  }
+
+  .social-link {
+    width: 44px;
+    height: 44px;
+  }
+
+  .intro-modal-close {
+    width: 44px;
+    height: 44px;
+  }
+}
+
+/* ---- 超小屏幕优化 (< 375px) ---- */
+@media (max-width: 375px) {
+  :root {
+    --font-size-4xl: 1.875rem;
+    --font-size-3xl: 1.5rem;
+    --font-size-2xl: 1.25rem;
+    --container-padding: 0.75rem;
+  }
+
+  .hero-title-gradient {
+    font-size: 2rem;
+  }
+
+  .hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .btn {
+    padding: 8px 20px;
+    font-size: 0.875rem;
+  }
+
+  .section-badge {
+    font-size: 0.75rem;
+  }
+}

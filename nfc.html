@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="童声同音NFC智能教材 - 传统教材与NFC技术融合，触碰即可聆听标准发音。">
+  <title>NFC智能教材 - 童声同音</title>
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo/favicon.png">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="header-container">
+      <a href="index.html" class="logo"><span class="logo-icon"><img src="assets/images/logo/favicon.png" alt=""></span><span class="logo-text">童声同音</span></a>
+      <nav class="navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link">首页</a></li>
+          <li><a href="app.html" class="nav-link">APP下载</a></li>
+          <li><a href="pen.html" class="nav-link">点读笔</a></li>
+          <li><a href="nfc.html" class="nav-link">NFC教材</a></li>
+          <li><a href="team.html" class="nav-link">团队介绍</a></li>
+          <li><a href="join.html" class="nav-link">加入我们</a></li>
+        </ul>
+      </nav>
+      <button class="mobile-menu-btn" aria-label="菜单"><span class="hamburger"></span></button>
+    </div>
+    <div class="nav-overlay"></div>
+  </header>
+
+  <!-- Product Hero -->
+  <section class="hero hero-nfc">
+    <div class="hero-bg">
+      <img src="assets/images/banners/nfc.png" alt="" class="hero-bg-img">
+    </div>
+    <div class="hero-overlay hero-overlay-nfc"></div>
+    <div class="hero-content">
+      <div class="animate-on-scroll hero-icon-large"><img src="assets/icons/icon_book.svg" alt="" class="icon-stroke-primary"></div>
+      <h1 class="animate-on-scroll hero-title-nfc">NFC智能教材</h1>
+      <p class="animate-on-scroll hero-desc-nfc">传统纸质教材与NFC技术深度融合，触碰即可聆听标准发音，让学习不再孤单</p>
+    </div>
+  </section>
+
+  <!-- 技术原理 -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-title animate-on-scroll">
+        <span class="section-badge">技术原理</span>
+        <h2>NFC让教材"开口说话"</h2>
+        <p>每个NFC芯片内嵌标准发音音频，点读笔触碰即可触发播放</p>
+      </div>
+
+      <div class="steps animate-on-scroll">
+        <div class="step">
+          <div class="step-number">1</div>
+          <div class="step-title">触碰</div>
+          <div class="step-desc">点读笔轻触教材NFC区域</div>
+          <span class="step-arrow">→</span>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <div class="step-title">识别</div>
+          <div class="step-desc">NFC芯片0.1秒快速响应</div>
+          <span class="step-arrow">→</span>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <div class="step-title">播放</div>
+          <div class="step-desc">播放标准普通话发音</div>
+          <span class="step-arrow">→</span>
+        </div>
+        <div class="step">
+          <div class="step-number">4</div>
+          <div class="step-title">互动</div>
+          <div class="step-desc">跟读评测、互动问答</div>
+        </div>
+      </div>
+
+      <div class="animate-on-scroll nfc-explain">
+        <div class="nfc-explain-box">
+          <p class="nfc-explain-text">
+            <img src="assets/icons/icon_nfc.svg" alt="" class="icon-stroke-primary" style="vertical-align:-0.125em;margin-right:0.3em;width:1em;height:1em;"> <strong>NFC（近场通信）</strong>是一种短距离无线通信技术。我们在教材每个知识点区域嵌入NFC芯片，芯片内存储对应的音频资源标识。当点读笔靠近芯片时，自动读取标识并播放预存的音频内容，实现"触碰即读"的智能体验。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 对比优势 -->
+  <section class="section">
+    <div class="container">
+      <div class="section-title animate-on-scroll">
+        <span class="section-badge">对比优势</span>
+        <h2>为什么选择NFC教材</h2>
+      </div>
+
+      <div class="animate-on-scroll comparison-wrapper">
+        <table class="comparison-table">
+          <thead>
+            <tr>
+              <th>对比维度</th>
+              <th>传统教材</th>
+              <th>NFC智能教材</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>互动性</td>
+              <td>仅文字图片，无互动</td>
+              <td class="comparison-highlight">触碰即读，语音互动</td>
+            </tr>
+            <tr>
+              <td>发音指导</td>
+              <td>需教师指导或音频设备</td>
+              <td class="comparison-highlight">内嵌标准发音，随时聆听</td>
+            </tr>
+            <tr>
+              <td>内容更新</td>
+              <td>重新印刷，周期长</td>
+              <td class="comparison-highlight">APP在线更新，即时同步</td>
+            </tr>
+            <tr>
+              <td>多语言支持</td>
+              <td>单一语言版本</td>
+              <td class="comparison-highlight">多语种自由切换</td>
+            </tr>
+            <tr>
+              <td>学习反馈</td>
+              <td>无反馈机制</td>
+              <td class="comparison-highlight">跟读评测，即时纠正</td>
+            </tr>
+            <tr>
+              <td>使用门槛</td>
+              <td>低</td>
+              <td class="comparison-highlight">低（操作同样简单）</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容示例 -->
+  <section class="section bg-white">
+    <div class="container">
+      <div class="section-title animate-on-scroll">
+        <span class="section-badge">教材内容</span>
+        <h2>丰富内容，温暖呈现</h2>
+      </div>
+
+      <div class="content-grid">
+        <div class="card animate-on-scroll">
+          <div class="card-image card-image-culture">
+            <img src="assets/images/textbook/story.jpg" alt="">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">民族文化故事</h3>
+            <p class="card-description">精选各民族经典故事，在普通话学习中感受民族文化魅力，增进民族了解与认同。</p>
+          </div>
+        </div>
+        <div class="card animate-on-scroll">
+          <div class="card-image card-image-pronunciation">
+            <img src="assets/images/textbook/speak.png" alt="">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">普通话发音</h3>
+            <p class="card-description">系统化声母、韵母、声调训练，从基础到进阶，循序渐进掌握标准普通话发音。</p>
+          </div>
+        </div>
+        <div class="card animate-on-scroll">
+          <div class="card-image card-image-dialog">
+            <img src="assets/images/textbook/talk.jpeg" alt="">
+          </div>
+          <div class="card-content">
+            <h3 class="card-title">日常对话</h3>
+            <p class="card-description">贴近生活的情景对话练习，学以致用，让普通话成为日常交流的自然选择。</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- APP下载 -->
+  <section class="section section-cta">
+    <div class="container animate-on-scroll">
+      <h2 class="cta-title">下载配套APP</h2>
+      <p class="cta-desc-narrow">NFC教材需配合童声同音APP使用，下载APP解锁完整学习体验</p>
+      <div class="cta-buttons">
+        <a href="#" class="btn btn-white btn-download-ios">
+          <span><img src="assets/icons/apple-fill.svg" alt="" class="icon-fill-current" style="vertical-align:-0.125em;width:1em;height:1em;"></span> App Store
+        </a>
+        <a href="#" class="btn btn-white btn-download-android">
+          <span><img src="assets/icons/google-play.svg" alt="" class="icon-fill-current" style="vertical-align:-0.125em;width:1em;height:1em;"></span> 安卓市场
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <div id="footer-placeholder"></div>
+
+  <button class="back-to-top" aria-label="回到顶部"><img src="assets/icons/up.svg" alt=""></button>
+
+  <script src="js/navigation.js"></script>
+  <script src="js/animation.js"></script>
+  <script src="js/download.js"></script>
+  <script src="js/footer-loader.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
