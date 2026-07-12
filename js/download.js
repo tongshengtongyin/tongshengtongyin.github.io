@@ -5,7 +5,7 @@
 class DownloadDetector {
   constructor() {
     this.iosLink = 'https://apps.apple.com/app/id-placeholder'; // 替换为实际App Store链接
-    this.androidLink = 'https://gitcode.com/tongshengtongyin/TSTY/releases/download/v2.0/tsty-base.apk'; // 替换为实际Google Play链接
+    this.androidLink = 'https://gitcode.com/tongshengtongyin/TSTY/releases/download/v2.0.2/app-tts.apk'; // 替换为实际Google Play链接
     this.init();
   }
 
