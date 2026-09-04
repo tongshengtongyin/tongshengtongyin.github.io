@@ -7,8 +7,8 @@
    ============================================ */
 
 // 后端 API 地址：同源部署（通过 baked 后端访问网站）时用相对路径即可
-const CORPUS_API_URL = '/api/corpus';
-const CORPUS_COUNT_URL = '/api/corpus/count';
+const CORPUS_API_URL = 'http://123.207.116.44:5000/api/corpus';
+const CORPUS_COUNT_URL = 'http://123.207.116.44:5000/api/count';
 
 document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('corpus-form');
